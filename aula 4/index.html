@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas e Atributos</title>
+</head>
+<body>
+    
+    <h1 id="main-title">Relatório Financeiro Q1</h1>
+
+    <p class="text-highlight">Abaixo apresentam os dados oficiais do primeiro trimestre</p>
+
+    <table border="1" id="sales-table">
+       <!--thead: define o cabeçario fixo da tabela-->
+       <thead>
+           <tr>
+                 <!--th: célula de cabeçalho (título da coluna)-->
+               <th>Produto</th>
+               <th>Quantidade</th>
+               <th>Preço Unitário</th>
+               <th>Total</th>
+           </tr>
+       </thead>
+
+         <!-- tbody: onde os dados reais são inseridos-->
+        <tbody>
+            <!--linha 1-->
+            <tr>
+                <td>Notebook Pro</td>
+                <td>10</td>
+                <td>1.200,00$</td>
+                <td>12.000,00$</td>
+            </tr>
+
+            <!--linha 2-->
+            <tr>
+                <!--td: célula da tabela-->
+                <td>Monitor 4K Curved</td>
+                <td>85</td>
+                <td>450,00$</td>
+                <td>2.250,00$</td>
+            </tr>
+
+            <tr>
+                <!--linha 3-->
+                <td> Teclado mecânico RGB</td>
+                <td>20</td>
+                <td>479,00$</td>
+                <td>9500,00$</td>
+            </tr>
+
+
+        </tbody>
+
+        <tfoot>
+            <tr>
+           
+               <!--colspan faz esta célula ocupar o espaço de 3 colunas-->
+               <td colspan="3"><strong>Faturamento Bruto</strong></td>
+               <td>
+               </td>
+            </tr>
+        </tfoot>
+
+        <table>
+
+            <p title="Última atualização: 18 de fevereiro de 2026" id="footer note">
+                Passe o mouse aqui para ver a data da última revisão
+            </p>
+
+        </table>
+</body>
+</html>

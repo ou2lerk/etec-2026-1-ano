@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aula 6</title>
+</head>
+
+<body>
+
+
+    <form action="#" method="POST"></form>
+
+    <fieldset>
+        <legend>Escolha o seu Plano de Subscrição</legend>
+
+        <input type="radio" id="plano-básico" name="plano" value="básico" checked>
+        <label for="plano-básico">Básico (Gratuito)</label><br>
+
+        <input type="radio" id="plano-premium" name="plano" value="premium" <label for="plano-premium">Premium
+        (9.99R$/mês)</label>
+
+        <input type="radio" id="empresárial" name="plano" value="empresárial" <label for="empresárial">Empresárial
+        (49,99R$/mês)</label>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Interesses Técnicos (Marque todos os que desejar)</legend>
+
+        <input type="checkbox" id="html" name="interesse" value="html">
+        <label for="html">HTML5 Semântico</label><br>
+
+        <input type="checkbox" id="html" name="interesse" value="css">
+        <label for="css">CSS3 Avançado</label>
+
+        <input type="checkbox" id="html" name="interesse" value="JavaScript">
+        <label for="JavaScript">JavaScript</label>
+
+        <input type="checkbox" id="html" name="interesse" value="UI/UX">
+        <label for="UI/UX">Design UI/UX</label>
+    </fieldset>
+
+    <br>
+
+    <label for="pais">Pais de Residência:</label><br>
+    <select id="pais" name="nacionalidade">
+        <option value="pt" selected>Portugal</option>
+        <option value="br">Brasil</option>
+        <option value="ao">Angola</option>
+    </select>
+
+    <br><br>
+
+    <label for="bio">Conte-nos um pouco sobre a sua experiência:</label><br>
+    <textarea id="bio" name="mensagem" rows="5" cols="40" maxlength="200"></textarea>
+
+    <br><br>
+
+    <button type="submit">Submeter pedido</button>
+
+    </form>
+</body>
+
+</html>

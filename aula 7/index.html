@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 07 - Meu Primeiro CSS</title>
+
+    <style>
+
+        body {
+           background-color: #e0f7fa;
+           font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: navy;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px auto;
+            width: 300px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border: 0.5px solid navy;
+        }
+
+        #destaque {
+            color: crimson;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .texto-azul {
+            color: blue;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Iniciando no Mundo Visual</h1>
+
+    <div class="card">
+      <p class="texto-azul">Este é um cartão estilizado com classe.</p>
+      <p id="destaque">Eu sou um texto de destaque único!</p>
+    </div>
+
+    <div class="card">
+      <p class="texto-azul">Este é um cartão estilizado com classe.</p>
+      <p id="destaque">Eu sou um texto de destaque único!</p>
+    </div>
+
+    <p style="text-align: center; color: gray;">
+        Texto centralizado via CSS Inline
+    </p>
+
+</body>
+</html>

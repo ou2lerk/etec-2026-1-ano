@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 12</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #f7f7f7;
+            
+
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 48px;
+        }
+
+
+        .flex-container {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+            background: #eee;
+            border-radius: 10px;
+        }
+
+        .flex-item {
+            color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            font-weight: bold;
+            min-width: 30px;
+            text-align: center;
+            transition: 0.3s ease;
+        }
+
+        .flex-item:hover {
+            transform: scale(1.1);
+        }
+
+        .item-1 {
+            background: #3498db;
+        }
+
+        .item-2 {
+            background: #e74c3c;
+        }
+
+        .item-3 {
+            background: #2ecc71;
+
+        }
+
+        .linha {
+            display: flex;
+            gap: 6px;
+            justify-content: center;
+            padding: 20px;
+            background: #1a1a2e;
+        }
+
+        .linha2 {
+            display: flex;
+            gap: 6px;        
+        }
+
+        .flex-container2 {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+            background: #1a1a2e;
+            padding: 25px;
+
+        }
+        .flex-container3 {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+            background: #1a1a2e;
+            padding: 25px;
+            max-width: 50%;
+        }
+
+        .flex-container4 {
+            color: white;
+            display: flex;
+            justify-content: center;
+            padding: 5%;
+            min-width: 30%;
+            background: #1a1a2e;
+        }
+        
+        .titulo-placar {
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            font-size: 38px;
+            align-items: top;
+            margin-top: 60%;
+            font-weight: bold;
+    
+        }
+
+        
+        .titulo-placar2 {
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            font-size: 38px;
+            align-items: top;
+            
+            font-weight: bold;
+    
+        }
+
+       .grid {
+            display: flex;       
+            flex-wrap: wrap;     
+            width: 72px;         
+            margin: 0 auto;     
+            gap: 4px;
+            
+        }
+
+       .bloco-roxo {
+            width: 30px;
+            height: 30px;
+            background: #670bd1;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+}
+        
+
+        
+        .container-pai {
+            justify-content: center;
+            max-width: 100%;
+            max-height: 100%;
+            margin: 0;
+            display: flex;
+        }
+
+
+        .pontuacao {
+            display: flex;
+            font-size: 24px;
+            margin-top: -35%;
+            justify-content: center;
+            color: #fbff00;
+            font-weight: bold;
+            
+        }
+
+        .filho {
+            width: 60px;
+            height: 60px;
+            background: #e74c3c;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+
+        }
+
+        .borda {
+            display: flex;
+            border: solid 3px rgb(10, 228, 228);
+            padding: 40px;
+            justify-content: center;
+            align-items: center;
+
+            border-radius: 15px;
+        }
+
+        .filho-1 {
+            background: #3498db;
+        }
+
+        .filho-2 {
+            background: #f1c40f;
+        }
+
+         .filho-3 {
+            background: #2ecc71;
+        }
+
+    
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="flex-item item-1">1</div>
+        <div class="flex-item item-2">2</div>
+        <div class="flex-item item-3">3</div>  
+    </div>
+
+    <div class="linha">
+        <div class="filho"></div>
+        <div class="filho"></div>
+        <div class="filho"></div>
+        <div class="filho"></div>
+    </div>
+
+     <div class="linha">
+        <div class="filho filho-1"></div>
+        <div class="filho filho-1"></div>
+        <div class="filho filho-1"></div>
+        <div class="filho filho-1"></div>
+    </div>
+
+     <div class="linha">
+        <div class="filho filho-2"></div>
+        <div class="filho filho-2"></div>
+        <div class="filho filho-2"></div>
+        <div class="filho filho-2"></div>
+    </div>
+
+     <div class="linha">
+        <div class="filho filho-3"></div>
+        <div class="filho filho-3"></div>
+        <div class="filho filho-3"></div>
+        <div class="filho filho-3"></div>
+    </div>
+
+    <h1>EXERCÍCIO 1</h1>
+    <div class="linha">
+        <div class="filho"></div>
+        <div class="filho"></div>
+        <div class="filho"></div>
+        <div class="filho"></div>
+    </div>
+
+    <h1>EXERCÍCIO 2</h1>
+
+    <div class="flex-container2">
+          <div class="linha2">
+        <div class="filho"></div>
+        <div class="filho"></div>
+        <div class="filho"></div>
+        <div class="filho"></div>
+    </div>
+
+     <div class="linha2">
+        <div class="filho filho-1"></div>
+        <div class="filho filho-1"></div>
+        <div class="filho filho-1"></div>
+        <div class="filho filho-1"></div>
+    </div>
+
+     <div class="linha2">
+        <div class="filho filho-2"></div>
+        <div class="filho filho-2"></div>
+        <div class="filho filho-2"></div>
+        <div class="filho filho-2"></div>
+    </div>
+
+     <div class="linha2">
+        <div class="filho filho-3"></div>
+        <div class="filho filho-3"></div>
+        <div class="filho filho-3"></div>
+        <div class="filho filho-3"></div>
+        </div>
+
+
+    </div>
+  
+    <h1>EXERCÍCIO 3</h1>
+    
+    <div class="container-pai">
+
+           <div class="flex-container3">
+          <div class="linha2">
+        <div class="filho"></div>
+        <div class="filho"></div>
+        <div class="filho"></div>
+        <div class="filho"></div>
+    </div>
+
+     <div class="linha2">
+        <div class="filho filho-1"></div>
+        <div class="filho filho-1"></div>
+        <div class="filho filho-1"></div>
+        <div class="filho filho-1"></div>
+    </div>
+
+     <div class="linha2">
+        <div class="filho filho-2"></div>
+        <div class="filho filho-2"></div>
+        <div class="filho filho-2"></div>
+        <div class="filho filho-2"></div>
+    </div>
+
+        <div class="linha2">
+         <div class="filho filho-3"></div>
+         <div class="filho filho-3"></div>
+         <div class="filho filho-3"></div>
+         <div class="filho filho-3"></div>
+        </div>
+    </div>
+
+    <div class="flex-container4">
+        <div class="placar"> 
+            <div class="titulo-placar"><p class="titulo"></p>Placar:</div>
+            <div class="pontuacao"><p class="pontos">5 PTS</p></div>
+
+        </div>
+
+    </div>
+        
+    </div>
+
+    <h1>EXERCÍCIO 4</h1>
+
+
+    <div class="container-pai">
+
+           <div class="flex-container3">
+          <div class="linha2">
+        <div class="filho"></div>
+        <div class="filho"></div>
+        <div class="filho"></div>
+        <div class="filho"></div>
+    </div>
+
+     <div class="linha2">
+        <div class="filho filho-1"></div>
+        <div class="filho filho-1"></div>
+        <div class="filho filho-1"></div>
+        <div class="filho filho-1"></div>
+    </div>
+
+     <div class="linha2">
+        <div class="filho filho-2"></div>
+        <div class="filho filho-2"></div>
+        <div class="filho filho-2"></div>
+        <div class="filho filho-2"></div>
+    </div>
+
+        <div class="linha2">
+         <div class="filho filho-3"></div>
+         <div class="filho filho-3"></div>
+         <div class="filho filho-3"></div>
+         <div class="filho filho-3"></div>
+        </div>
+    </div>
+
+    <div class="flex-container4">
+        <div class="borda">  <div class="placar"> 
+            <div class="titulo-placar2"><p class="titulo"></p>Placar:</div>
+            <div class="pontuacao"><p class="pontos">5 PTS</p></div>
+            
+            <div class="grid">  
+            <div class="bloco-roxo"></div>
+            <div class="bloco-roxo"></div>
+            <div class="bloco-roxo"></div>
+            <div class="bloco-roxo"></div>
+             </div>
+          
+            </div></div>
+      
+
+    </div>
+        
+    </div>
+
+
+
+  
+
+
+</body>
+</html>

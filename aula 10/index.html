@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        .container {
+            background-color: #f0f0f0;
+            padding: 20px;
+            border: 2px solid #ccc;
+        }
+
+        .caixa-central {
+            width: 300px;
+            background-color: #8e44ad;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin: 50px auto;
+        }
+
+        .bloco-vizinho {
+            background-color: #e67e22;
+            padding: 15px;
+            margin-bottom: 30px;
+            margin-top: 30px;
+        }
+
+        .bloco-vizinho-2 {
+            width: 50%px;
+            background-color: #e67e22;
+            padding: 15px;
+            margin-bottom: 30px;
+            margin-top: 30px;
+        }
+
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div class="container">
+
+        <div class="bloco-vizinho">
+            Bloco vizinho 1 (margem inferior: 30px)
+        </div>
+
+        <div class="bloco-vizinho 2">
+            Bloco vizinho 2 (margem superior: 30px)
+        </div>
+
+        <div class="caixa-central">
+            Eu estou centralizado com 'margin: auto'!
+        </div>
+    </div>
+</body>
+</html>
